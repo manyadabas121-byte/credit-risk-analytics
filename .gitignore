@@ -1,0 +1,32 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python tooling used for optional notebooks or checks
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local database exports and credentials
+*.dump
+*.backup
+*.sql.gz
+
+# Raw or exported data
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+*.csv
+*.xlsx
+*.xlsm
+
+# Editor settings
+.vscode/
+.idea/
