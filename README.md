@@ -103,7 +103,3 @@ Do not commit credentials, customer identifiers, or exported production data.
 - compare the transparent triage score with a calibrated probability-of-default model
 - add fairness checks only where lawful, necessary, and properly governed
 - connect the analytical views to a dashboard
-
-## Author
-
-Built as a credit-risk analytics portfolio project with a focus on clear SQL, traceable assumptions, and recruiter-friendly documentation.
